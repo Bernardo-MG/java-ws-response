@@ -154,17 +154,14 @@
 
    <properties>
       <!-- ============================================== -->
-      <!-- ================ JAVA VERSION ================ -->
-      <!-- ============================================== -->
-      <java.version>11</java.version>
-      <!-- ============================================== -->
       <!-- =============== MANIFEST DATA ================ -->
       <!-- ============================================== -->
-      <manifest.name>com/bernardomg/framework/ws/response/ws-response</manifest.name>
+      <manifest.name>com/bernardomg/framework/ws/response/ws/response</manifest.name>
       <!-- ============================================== -->
       <!-- =========== DEPENDENCIES VERSIONS ============ -->
       <!-- ============================================== -->
       <assertj.version>3.27.7</assertj.version>
+      <bernardomg.framework.validation.version>0.2.5</bernardomg.framework.validation.version>
       <junit.jupiter.version>6.0.3</junit.jupiter.version>
       <mockito.version>5.23.0</mockito.version>
       <log4j.version>2.25.3</log4j.version>
@@ -204,6 +201,15 @@
    </dependencyManagement>
 
    <dependencies>
+      <!-- ============================================== -->
+      <!-- ================ FRAMEWORK =================== -->
+      <!-- ============================================== -->
+      <dependency>
+         <!-- Validation -->
+         <groupId>com.bernardomg.framework</groupId>
+         <artifactId>validation</artifactId>
+         <version>${bernardomg.framework.validation.version}</version>
+      </dependency>
       <!-- ============================================== -->
       <!-- ================== LOGGERS =================== -->
       <!-- ============================================== -->
