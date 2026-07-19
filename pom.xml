@@ -90,7 +90,7 @@
                <!-- Github repository -->
                <id>github</id>
                <name>GitHub Packages</name>
-               <url>https://maven.pkg.github.com/bernardo-mg/ws-response</url>
+               <url>https://maven.pkg.github.com/bernardo-mg/java-ws-response</url>
             </repository>
          </distributionManagement>
       </profile>
